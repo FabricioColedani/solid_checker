@@ -1,0 +1,14 @@
+{
+  "thresholds": {
+    "max_methods_per_class": 10,
+    "max_conditionals_per_method": 4,
+    "max_parameters_per_method": 5,
+    "max_class_attributes": 15,
+    "cyclomatic_complexity_limit": 10
+  },
+  "languages": ["py", "js", "ts", "jsx", "tsx", "java", "cs"],
+  "exclude_dirs": ["node_modules", "__pycache__", ".git", "dist", "build", "venv", "env"],
+  "exclude_files": ["test_", ".spec.", ".test."],
+  "report_format": "terminal",
+  "verbose": true
+}
